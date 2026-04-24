@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/Octa/Documents/Proyects//**)",
+      "Read(//c/Users/Octa/**)",
+      "Bash(flutter --version)",
+      "Bash(flutter create *)",
+      "Bash(flutter pub *)",
+      "Bash(flutter analyze *)",
+      "Bash(flutter build *)",
+      "Bash(flutter run *)",
+      "Bash(flutter devices *)",
+      "Bash(flutter doctor *)",
+      "Bash(where chrome *)",
+      "Bash(where msedge *)",
+      "Bash(dir \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\")",
+      "Bash(dir \"C:\\\\Program Files \\(x86\\)\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe\")",
+      "Bash(CHROME_EXECUTABLE=\"/c/Program Files \\(x86\\)/Microsoft/EdgeCore/147.0.3912.72/msedge.exe\" flutter run -d web-server --web-port 8080)",
+      "Bash(curl -s http://localhost:8080)",
+      "Bash(flutter emulators *)"
+    ]
+  }
+}
